@@ -63,8 +63,4 @@ One pass establishes neither a human baseline nor general model saturation.
 
 Model program SHA-256: `f47bdc0358868e8589363c061b10395fb3ec529394622a1df7d22b6e7fb422cc`
 
-## AI disclosure
-
-Dixi Yao proposed the task direction. OpenAI Codex assisted with simulation,
-implementation, documentation and checks. A separate blind Codex session
-produced the evaluated program.
+[AI usage disclosure](AI_DISCLOSURE.md) · [Astra trial](astra63_running_log/README.md)
