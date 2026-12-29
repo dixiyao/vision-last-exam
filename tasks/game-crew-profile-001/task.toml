@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-crew-profile-001"
+version = "0.1.0"
+description = "Reconstruct two convoy runs and audit avoidable actions through occluded lane changes"
+keywords = ["vle", "vision", "identity", "occlusion", "playstyle"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+author_name = "Dixi Yao"
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "original-controlled-simulation"
+source_id = "game-crew-profile-001-v1"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "960x540"
+video_fps = 25
+video_duration_sec = 32
+reward_rule = "Exact final permutation, player event log and cumulative fictional profile for both runs."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
