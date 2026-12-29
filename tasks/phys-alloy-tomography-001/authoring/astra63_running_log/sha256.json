@@ -1,0 +1,20 @@
+{
+  "environment/assets/scan00.png": "e40ddbe8ebad841adab283404e53a548c30013105580f229cdebc588165936dd",
+  "environment/assets/scan01.png": "37a53cfd2dce051ae14f6e1bea2684d4aa94fb6712fa403e9976bcdafc39fba6",
+  "environment/assets/scan02.png": "c65dcd36783caa2744db562063fd82a49da752c16ba98b97f5eee2344dce67be",
+  "environment/assets/scan03.png": "16156f934c0a830461d72b2fbc223e578dbcfd8d90eb9f3858bd7ce5ea41c15a",
+  "environment/assets/scan04.png": "df9d7bbe069a0a64b06d60c036dbb779a5637c4a76d4e37eeb30288cbe210575",
+  "environment/assets/scan05.png": "bd2a7e464ad06779ab05ee7a7bb333b113a4333b354d87944f349cb08985a9f5",
+  "environment/assets/scan06.png": "2546e7ed87d3af7a60216efaaefec0dfc7ae967c1d9b2c637de30469198afbeb",
+  "environment/assets/scan07.png": "56669e311b2cbb2adb3d82a4b53cce5932bcccdc462eb9aac710a9dcc68a240d",
+  "environment/assets/scan08.png": "1fbfddf543947740c20293dc47ae6b28c126c865db462bd9b61085c0c6ec69c5",
+  "environment/assets/scan09.png": "71f80e70de6a9f5ac5227db66c5ac244f6aa6ec359d91d1544e958cec4061f7c",
+  "environment/assets/scan10.png": "44175a4e114efd2e3da466032c16aecc0c83e1b3e317cfbeed97d58964528539",
+  "environment/assets/scan11.png": "61ff19bf85e61c9a3d45e8aed90f93d467d71a45823428967020e80505b857ba",
+  "environment/assets/seed.data": "1b708040eb73032aa43637846ef8df9f0437d580f80ddcfe11c5697bea10e7f6",
+  "environment/assets/start.in": "72e5846c5d873a75636389e6ea09a8f33624d490cef1d34134dabb1a4140ef9b",
+  "instruction.md": "66d0019987a89f8a570e166e49f25f7f10bfe54dd4fb8c7610e2b28742fe210e",
+  "tests/evaluate.py": "0c141383126e85bd76b88de44cac239f258ecbdbbb60e133265d9634a7f05478",
+  "tests/gt.json": "69c5edea4b238adb5fb58aa3f9c44e5b3870ec1015b8310e1218c8d7469538e9",
+  "authoring/astra63_running_log/candidate.py": "cb98f4977b693595f3e9c0e902319a0d5d3285c9d5d5da352cbf78542fdaa74a"
+}

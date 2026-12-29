@@ -1,0 +1,11 @@
+units metal
+atom_style atomic
+boundary f f f
+read_data seed.data
+mass 1 55.845
+mass 2 195.084
+mass 3 1
+# PATCH
+group holes type 3
+delete_atoms group holes compress no
+write_dump all custom sites.dump id type x y z modify sort id
