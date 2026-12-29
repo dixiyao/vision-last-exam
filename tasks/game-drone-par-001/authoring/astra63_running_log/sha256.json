@@ -1,0 +1,7 @@
+{
+  "environment/assets/survey.mp4": "f13cac896a9c113020c13d7078584858ead578549cff864b60f56f2bed4f329f",
+  "instruction.md": "d62347495c1fc0fdb057be62ffc38ac1ac58ef55ece937b4bb6b2c1ba5ece140",
+  "tests/evaluate.py": "d2770cdf0cdb4239b667318376eb4adf7980400651f677905325d6657c565ae5",
+  "tests/gt.json": "e7df407cdea680a3dee7b0da8e1a22f85d4e800722a8dee7f69e6942b2bed3c7",
+  "authoring/astra63_running_log/candidate.py": "37ee2533f77e7c16fabb4a74f74cc1515d94216fb89a5005ca329ed17c13d068"
+}
