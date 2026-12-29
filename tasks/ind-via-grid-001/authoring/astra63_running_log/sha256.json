@@ -1,0 +1,12 @@
+{
+  "environment/assets/l0.png": "f02dfa90b12f1f145410a3ffcfa6c7719398c13bf5087a23bd29bb6989dfc29f",
+  "environment/assets/l1.png": "3b3ddebd5f0862351e66cb2ed5af387b823ddfaf683b136c4e4ee82f4f587622",
+  "environment/assets/lower.png": "a7a177083a7eae996f841e13b16b0d586b32e3f526697f3d2da2f5def9a2213a",
+  "environment/assets/u0.png": "4c875c904dbb8fb7208be189c215fed77d3e5b6e0cbbc606f4df1db4cc87678d",
+  "environment/assets/u1.png": "7ebf12c1ac3f341820ba16a3ca3d204f11c214f0f391a58cc73312a1f37a938a",
+  "environment/assets/upper.png": "49d86149215392a2d49ae2dcf95ff5ef54b32660edcfd8ee1489864dd09d0732",
+  "instruction.md": "dea543b9fe73795a609b028f315f95b528caa5ee638ac5357bc6bf228c12be1d",
+  "tests/evaluate.py": "9b6d77bb087204e4ab1579febf61d2b37b6c32f9335a3734694fed16f33f83a3",
+  "tests/gt.json": "c8d7bc6312a7d3ba86ed791877b50f83fda034d2743ca2cc3ec32ffc93d33ded",
+  "authoring/astra63_running_log/candidate.py": "dbc6c5aa3446477a966a2cd226c85b2d2ddd632b187eb0327965293f2d297b4b"
+}
