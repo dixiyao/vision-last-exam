@@ -10,7 +10,7 @@ Sample each image at the calibrated projected site centres and invert the separa
 
 ## Ground truth and scope
 
-Original controlled scientific simulation by Dixi Yao. Ground truth comes from two serial LAMMPS dumps of an ideal simple-cubic specimen before and after defect placement. Images are generated from the target dump. A separate replay compares all patched IDs and coordinates.
+ Ground truth comes from two serial LAMMPS dumps of an ideal simple-cubic specimen before and after defect placement. Images are generated from the target dump. A separate replay compares all patched IDs and coordinates.
 
 This is an idealized parallel-beam occupancy experiment at fixed lattice
 positions. It models linear projected mass with a separable spot response,
@@ -49,22 +49,3 @@ Validated with the repository validator and Harbor 0.31.0 on Linux Docker.
 The oracle earned 1, nop earned 0 and the strict verifier robustness probes
 passed. Eleven additional invalid or blind submissions scored zero.
 Input size is 685,543 bytes.
-
-## Frontier model self-evaluation
-
-GPT-6.3 Astra (medium) scored 1 in a single-pass code-generation test.
-Web search was disabled (`web_search = 0`). The inference client was online.
-The generated Python program ran offline in the task Docker image with
-`--network none`, 4 CPUs, 8 GiB RAM and a 120 s timeout. The model received all seven PNGs and the starter.
-The model received the full problem statement, filenames and public inputs
-only. There was no verifier feedback or repair loop. This is a limited
-self-test, not a full Harbor model leaderboard run. The model inverted the projection blur and reconstructed a binary volume. All 500 edits matched. The important constraint is consistency across entire rays, which a single projection cannot supply.
-One pass establishes neither a human baseline nor general model saturation.
-
-Model program SHA-256: `e83bdef2ec5d154ef203c943894bd34131622c817f9c79f5ccb0af58264b5c8e`
-
-## AI disclosure
-
-Dixi Yao proposed the task direction. OpenAI Codex assisted with simulation,
-implementation, documentation and checks. A separate blind Codex session
-produced the evaluated program.
