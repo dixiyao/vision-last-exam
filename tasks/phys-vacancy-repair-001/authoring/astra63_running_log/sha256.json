@@ -1,0 +1,14 @@
+{
+  "environment/assets/start.in": "b7c5bc8daaa56f3d2bb86762b622715e07df086bc82904a088a9dae0809feac5",
+  "environment/assets/view0.png": "d5265e6ebaf43d40d62ec97b5aee7d7529721e246ce06835bbf24bf0d703a96d",
+  "environment/assets/view1.png": "ad7132310bf7585a7570aa1403596458bd7a5b66db6a5b7210a00dc65500b920",
+  "environment/assets/view2.png": "d19379cb41a1577b629509d09441e6e6e7d7828563c36a8c11d37d9674f07254",
+  "environment/assets/view3.png": "fc680f0382c0ba1d9e3e4945d9e58efd532cb6f834f951a714c6a01c264e633b",
+  "environment/assets/view4.png": "72e9b630ff0ed84d20291b24a3e8db5b386bd20a1e10d14a2dd564220b7b99df",
+  "environment/assets/view5.png": "ab4970a2f73aa6b8a0b9d830001230cab7ef1d714d5869cf7039acaac457dab5",
+  "environment/assets/view6.png": "0d1f7b96963983b050fa57c8b45b083230e4ba9a048b880bba55bacb845eca73",
+  "instruction.md": "044128b16922709832b49d087cd98316094deda8880839507cd0f6f7ff166e9a",
+  "tests/evaluate.py": "378db8b9030097332a9e92f93788070349f3cf36b05b4d800c9544a04ea2ed5a",
+  "tests/gt.json": "cc78c4cd3c0a90797119a2729c98568329a441280bafba139b7f9b4e63ebc6d8",
+  "authoring/astra63_running_log/candidate.py": "e83bdef2ec5d154ef203c943894bd34131622c817f9c79f5ccb0af58264b5c8e"
+}
