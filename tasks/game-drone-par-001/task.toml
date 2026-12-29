@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-drone-par-001"
+version = "0.1.0"
+description = "Beat a drone par time by recovering 42 moving apertures from survey footage"
+keywords = ["vle", "vision", "drone", "control", "moving-gates"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+author_name = "Dixi Yao"
+domain = "D08 Games & Magic"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "original-controlled-simulation"
+source_id = "game-drone-par-001-v1"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "960x540"
+video_fps = 16
+video_duration_sec = 28
+reward_rule = "Cross all 42 moving gates within 500 mm at the crossing tick and finish strictly before 87 seconds."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 1200
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
